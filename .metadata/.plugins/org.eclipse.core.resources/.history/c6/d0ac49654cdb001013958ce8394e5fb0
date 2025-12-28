@@ -1,0 +1,14 @@
+/*
+ * uart.c
+ *
+ *  Created on: Dec 17, 2025
+ *      Author: akshay
+ */
+#include "uart.h"
+#include "stm32f407xx.h"
+
+RCC->AHB1ENR |= (1<<0);			//gpio a clock
+RCC->APB1ENR |= (1<<17);		//usart2 clock
+
+
+GPIOA

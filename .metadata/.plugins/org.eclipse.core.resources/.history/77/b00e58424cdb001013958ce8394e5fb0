@@ -1,0 +1,11 @@
+
+#ifndef UART_H_
+#define UART_H_
+
+void uart_init(void);
+void uart_tx_char(char c);
+void uart_tx_string(const char *str);
+
+RCC->AHB1ENR |= (1<<0);	//gpio a clock
+RCC->APB1ENR |= (1<<17);		//usart2 clock
+#endif /* UART_H_ */
